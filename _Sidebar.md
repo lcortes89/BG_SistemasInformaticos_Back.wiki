@@ -1,15 +1,15 @@
-### [Home](Home)
+### [🏠Home](Home)
 
-### [Getting Started](Getting-Started)
+### [🚀Getting Started](Getting-Started)
 
-### [Project Management & User Stories](Project-Management-&-User-Stories)
+### [📋Project Management & User Stories](Project-Management-&-User-Stories)
 
-### [Analysis and Diagrams](Analysis-and-Diagrams)
+### [🗺️Analysis and Diagrams](Analysis-and-Diagrams)
 
-### [Architecture](Architecture)
+### [🏛️Architecture](Architecture)
 
-### [Security](Security)
+### [🔐Security](Security)
 
-### [API Reference](API-Reference)
+### [🔌API Reference](API-Reference)
 
-### [Testing](Testing)
+### [🧪Testing](Testing)
