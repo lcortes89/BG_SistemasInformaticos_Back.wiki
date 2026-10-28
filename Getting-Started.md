@@ -132,3 +132,7 @@ To try the `prod` profile with PostgreSQL in Docker (`docker compose --profile p
 | The contact emails are not sent | Check `MAIL_USERNAME` and `MAIL_PASSWORD`: Gmail needs an **app password** (2-Step Verification on in the Google account) |
 | `./mvnw: Permission denied` | Run `chmod +x mvnw` |
 | `verify` fails with "coverage checks have not been met" | A new class has no tests: add them until the coverage is back above the minimum |
+
+---
+
+[↑ 1. 🏠Home](Home) • [3. 📋Project Management & User Stories →](Project-Management-&-User-Stories)

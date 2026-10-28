@@ -335,3 +335,7 @@ Returns `{ "token": "<new JWT>" }`: the JWTs issued before stop working, so the 
 ## Postman
 
 A Postman collection with every endpoint is included in the repository: `docs/postman/` *(to be added)*.
+
+---
+
+[← 6. 🔐Security](Security) • [↑ 1. 🏠Home](Home) • [8. 🧪Testing →](Testing)

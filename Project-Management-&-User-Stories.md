@@ -44,3 +44,7 @@ Its subtasks covered the backend (`POST /api/contacts` with validation), the fro
 - **Gitflow:** `feature/*`, `docs/*` and `chore/*` branches created from `dev`; `main` only receives `dev` at each delivery.
 - Every change reaches `dev` through a **Pull Request** with a short description and the Jira key.
 - **Conventional Commits** in English (`feat:`, `fix:`, `test:`, `docs:`, `chore:`…).
+
+---
+
+[← 2. 🚀Getting Started](Getting-Started) • [↑ 1. 🏠Home](Home) • [4. 🗺️Analysis and Diagrams →](Analysis-and-Diagrams)

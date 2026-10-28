@@ -307,3 +307,7 @@ classDiagram
 ## More diagrams
 
 The repository has 6 more diagrams that explain specific parts of the backend: the architecture, the layers of one feature (Contact), the Strategy pattern of the Excel / PDF exports, the image storage (local folder or Supabase), the login with two-step verification and the password confirmation for sensitive actions. They are in [`docs/diagrams.md`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/blob/main/docs/diagrams.md) and as PNG images in [`docs/diagrams/`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/tree/main/docs/diagrams).
+
+---
+
+[← 3. 📋Project Management & User Stories](Project-Management-&-User-Stories) • [↑ 1. 🏠Home](Home) • [5. 🏛️Architecture →](Architecture)

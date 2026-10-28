@@ -89,3 +89,7 @@ The report is generated in `target/site/jacoco/index.html`.
 ## Postman
 
 The endpoints were also tried by hand with **Postman** (collection in `docs/postman/`, *to be added*).
+
+---
+
+[← 7. 🔌API Reference](API-Reference) • [↑ 1. 🏠Home](Home)

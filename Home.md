@@ -27,3 +27,7 @@ Every REST endpoint with its access, request and response.
 
 ### [8. 🧪Testing](Testing)
 Unit, web layer, repository and integration tests, and the JaCoCo coverage check.
+
+---
+
+[2. 🚀Getting Started →](Getting-Started)

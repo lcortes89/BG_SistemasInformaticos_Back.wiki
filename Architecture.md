@@ -91,3 +91,7 @@ brand/
 | **Emails with `@Async`** | The visitor gets the answer at once, even if Gmail is slow |
 | **Nightly cleanups** | Expired links and unused images are deleted every night, so the database and the storage only keep what is useful |
 | **Pagination, indexes and `readOnly` transactions** | The admin lists stay fast when there are many contacts |
+
+---
+
+[← 4. 🗺️Analysis and Diagrams](Analysis-and-Diagrams) • [↑ 1. 🏠Home](Home) • [6. 🔐Security →](Security)

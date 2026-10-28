@@ -164,3 +164,7 @@ Actions protected with `@RequiresConfirmation`:
 | `409` | Conflict: duplicate email, brand with products, last active admin… |
 | `429` | Locked after 5 wrong passwords or codes (login, 2FA or password confirmation) |
 | `500` | Unexpected error, with a generic message |
+
+---
+
+[← 5. 🏛️Architecture](Architecture) • [↑ 1. 🏠Home](Home) • [7. 🔌API Reference →](API-Reference)
