@@ -1,3 +1,5 @@
+# 3. 📋Project Management & User Stories
+
 This individual project was planned and developed with an **Agile (Scrum) workflow** adapted to a one-person team, using **Jira** to organize and track the work. User stories defined the features from the point of view of the people who use the website, and kept the work focused on what they need.
 
 ## Workflow

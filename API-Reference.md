@@ -1,3 +1,5 @@
+# 7. 🔌API Reference
+
 The backend exposes a REST API under `/api`. Public endpoints are under `/api/...` and the administration endpoints under `/api/admin/...`.
 
 **Local base URL:** `http://localhost:8080`

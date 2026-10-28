@@ -1,3 +1,5 @@
+# 6. 🔐Security
+
 The backend is a **stateless REST API** secured with **Spring Security** and **JWT**. The public website does not need an account; only the administrators of the company log in to the panel.
 
 ## Overview

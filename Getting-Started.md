@@ -1,3 +1,5 @@
+# 2. 🚀Getting Started
+
 A step-by-step guide to clone, configure and run the Spring Boot backend on your computer.
 
 ## Requirements

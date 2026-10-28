@@ -1,3 +1,5 @@
+# 5. 🏛️Architecture
+
 The backend is a **Spring Boot REST API** built as a **monolith with a layered architecture**, organized **package by feature**. It is completely decoupled from the frontend: the Vue app only talks to it through JSON over HTTP, so each side can be developed, tested and deployed on its own.
 
 ## Overview

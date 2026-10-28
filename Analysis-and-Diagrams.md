@@ -1,3 +1,5 @@
+# 4. 🗺️Analysis and Diagrams
+
 The diagrams are written in [Mermaid](https://mermaid.js.org/), so GitHub draws them from the text and they are always up to date with the code. The same diagrams are in the repository ([`docs/diagrams.md`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/blob/main/docs/diagrams.md)) and as PNG images in [`docs/diagrams/`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/tree/main/docs/diagrams). The architecture diagram is on the [Architecture](Architecture) page.
 
 ## Analysis

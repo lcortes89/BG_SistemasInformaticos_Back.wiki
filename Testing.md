@@ -1,3 +1,5 @@
+# 8. 🧪Testing
+
 The backend is tested with **JUnit 5**, **Mockito**, **Spring Boot Test**, **MockMvc**, **Spring Security Test** and `@DataJpaTest`. The tests use an **H2 in-memory database**, so Docker is not needed to run them. Every user story was closed together with its tests.
 
 ```bash
