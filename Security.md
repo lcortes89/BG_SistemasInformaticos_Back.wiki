@@ -22,7 +22,7 @@ The backend is a **stateless REST API** secured with **Spring Security** and **J
 
 ## Authentication flow
 
-The full sequence is on [Analysis and Diagrams](Analysis-and-Diagrams#6-login-with-two-step-verification).
+The full sequence is on [`docs/diagrams.md`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/blob/main/docs/diagrams.md#7-login-with-two-step-verification).
 
 1. The frontend sends `POST /api/auth/login` with the header `Authorization: Basic base64(email:password)`.
 2. `LoginAttemptFilter` checks first if that email is locked. If it is, the answer is `429` and the password is not even checked.
@@ -69,7 +69,7 @@ Security details:
 
 ## Password confirmation for sensitive actions
 
-Destructive or important actions ask for the password again, even with a valid JWT. The sequence is on [Analysis and Diagrams](Analysis-and-Diagrams#7-password-confirmation-for-sensitive-actions).
+Destructive or important actions ask for the password again, even with a valid JWT. The sequence is on [`docs/diagrams.md`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/blob/main/docs/diagrams.md#8-password-confirmation-for-sensitive-actions).
 
 1. The frontend sends `POST /api/admin/account/confirm` with the password (and the 2FA code when 2FA is on).
 2. The API returns `{ "confirmToken": "...", "expiresInSeconds": 300 }`. The token is valid for **5 minutes** and only for that admin.

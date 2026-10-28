@@ -4,31 +4,7 @@ The backend is a **Spring Boot REST API** built as a **monolith with a layered a
 
 ## Overview
 
-```mermaid
-flowchart LR
-    visitor([Visitor]) --> spa
-    admin([Admin]) --> spa
-    subgraph front["Frontend · Vue 3 + Vite :5173"]
-        spa["Views + components"] --> comp["Composables"]
-        comp --> svc["Services + mappers + models"]
-        svc --> repo["Repositories (axios)"]
-        store["Pinia auth store (JWT)"] -.-> repo
-    end
-    repo -- "REST JSON · Bearer JWT" --> sec
-    subgraph back["Backend · Spring Boot 4 :8080"]
-        sec["Spring Security<br/>JWT · 2FA · login lock<br/>/api/admin/** = ADMIN"] --> ctrl["Controllers + DTOs"]
-        ctrl --> service["Services (interfaces + Impl)"]
-        service --> jpa["Spring Data JPA repositories"]
-        service --> mail["EmailNotificationService @Async"]
-        service --> files["Exporters (Excel / PDF)"]
-        service --> storage["ImageStorageService"]
-        jobs["Nightly cleanups @Scheduled"] --> jpa
-        jobs --> storage
-    end
-    jpa --> db[("MySQL 8 · Docker (dev)<br/>PostgreSQL · Supabase (prod)")]
-    storage --> img[("uploads/ folder<br/>or Supabase Storage")]
-    mail --> smtp["Gmail SMTP"]
-```
+The architecture diagram is in the repository: [`docs/diagrams.md`](https://github.com/lcortes89/BG_SistemasInformaticos_Back/blob/main/docs/diagrams.md#1-architecture).
 
 | Layer | Responsibility | Examples |
 | --- | --- | --- |

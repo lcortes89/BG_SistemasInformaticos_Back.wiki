@@ -11,10 +11,10 @@ BG Sistemas Informáticos sells and installs POS software, cash management syste
 Requirements, installation, environment variables, running the API and the tests, and common problems.
 
 ### [3. 📋Project Management & User Stories](Project-Management-&-User-Stories)
-Scrum workflow, the 4 sprints, the Jira board and an example user story.
+Scrum workflow, the 3 sprints plus future improvements, the Jira timeline and an example user story.
 
 ### [4. 🗺️Analysis and Diagrams](Analysis-and-Diagrams)
-Database design, entity-relationship diagram, class diagrams and sequence diagrams.
+Database design, entity-relationship diagram and class diagram.
 
 ### [5. 🏛️Architecture](Architecture)
 Layers, package-by-feature structure, design patterns and technical decisions.

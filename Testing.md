@@ -76,9 +76,15 @@ Coverage is measured with **JaCoCo** (`jacoco-maven-plugin` 0.8.13). `./mvnw ver
 
 The report is generated in `target/site/jacoco/index.html`.
 
-<!-- Screenshot of the JaCoCo report and of the "Tests run: ..., Failures: 0, Errors: 0" output of ./mvnw verify -->
+### Test results (`./mvnw verify`)
 
-> 📸 _Screenshots to be added._
+![Result of ./mvnw verify](images/tests-verify.png)
+
+### JaCoCo report
+
+![JaCoCo coverage report 1](images/jacoco-report1.png)
+
+![JaCoCo coverage report 2](images/jacoco-report2.png)
 
 ## Postman
 

@@ -14,10 +14,10 @@ This individual project was planned and developed with an **Agile (Scrum) workfl
 
 | Sprint | Dates | Goal |
 | --- | --- | --- |
-| 1 · Design, docs and base | until 13 Oct | Figma prototype, branding, first diagrams, project set-up and Jira |
-| 2 · MVP for review | 14 – 19 Oct | Home, Solutions, Clients, Contact, login and protected routes |
-| 3 · Dashboard and rates | 20 – 26 Oct | Administration panel, rates wizard, exports and technical decisions |
-| 4 · Quality and delivery | 27 – 30 Oct | Security improvements, search and filters, Supabase, tests, documentation and presentation |
+| 1 · Planning | 1 – 30 Sep | Requirements, backlog with epics and user stories, Figma (sketch, mockup and prototype), branding and first diagrams |
+| 2 · Base and MVP | 1 – 19 Oct | Development environment (Docker, Spring Boot, Vue) and the MVP for the review of 19 October: Home, Solutions, Clients, Contact, login and protected routes |
+| 3 · Panel and delivery | 20 – 30 Oct | Administration panel, rates wizard, exports, security (2FA, administrators, password confirmation), search and filters, Supabase, tests, documentation and presentation |
+| 4 · Future improvements | after the delivery | Rate simulations log, email verification of new admins, demo details and a chatbot |
 
 ## Example user story
 
@@ -31,13 +31,13 @@ The stories are written in Spanish in Jira. This is **BGSI-48 · Envío del form
 
 Its subtasks covered the backend (`POST /api/contacts` with validation), the frontend (form, validation and confirmation) and the tests of both.
 
-## Jira board
+## Jira timeline
 
-*Note: the Jira project is private, so the screenshots below document the backlog, the sprints and the timeline.*
+*Note: the Jira project is private, so the screenshots below document the timeline of the epics and the sprints.*
 
-<!-- Add here the screenshots: backlog, active sprint board, timeline and one user story -->
+![Jira timeline 1](images/jira-timeline-1.png)
 
-> 📸 _Screenshots to be added._
+![Jira timeline 2](images/jira-timeline-2.png)
 
 ## Version control
 
